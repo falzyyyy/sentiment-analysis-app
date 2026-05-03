@@ -40,8 +40,8 @@ export default function ResearchAnalytics({ batchResults = [] }: ResearchAnalyti
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={comparisonData} margin={{ top: 20, right: 30, left: 0, bottom: 0 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#000" />
-              <XAxis dataKey="name" stroke="#000" tick={{ fontClassName: 'font-mono', fontSize: 12 }} />
-              <YAxis stroke="#000" tick={{ fontClassName: 'font-mono', fontSize: 12 }} domain={[90, 100]} />
+              <XAxis dataKey="name" stroke="#000" tick={{ fontSize: 12 }} />
+              <YAxis stroke="#000" tick={{ fontSize: 12 }} domain={[90, 100]} />
               <Tooltip 
                 contentStyle={{ backgroundColor: '#000', border: '4px solid #FFD700', borderRadius: 0 }}
                 itemStyle={{ color: '#FFD700', fontFamily: 'monospace' }}
