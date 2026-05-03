@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { SentimentLog, PredictionResponse } from '@/lib/types';
+import { SentimentLog, PredictionResponse, ModelConfig } from '@/lib/types';
 import { predictSentiment } from '@/lib/api';
 
 interface AnalysisState {
