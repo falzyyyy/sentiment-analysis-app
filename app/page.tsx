@@ -74,7 +74,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <h2 className="font-mono font-bold text-2xl uppercase tracking-tighter mb-8 flex items-center gap-3">
             <span className="w-8 h-8 bg-brutal-green border-4 border-brutal-black" />
-            Research Analytics & Insights
+            Research Analytics & Insights v1.0
           </h2>
           <ResearchAnalytics batchResults={batchResults} />
         </div>
