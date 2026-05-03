@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+torch
+transformers
+emoji
+PySastrawi
+pandas
+numpy
+python-multipart
+scikit-learn
