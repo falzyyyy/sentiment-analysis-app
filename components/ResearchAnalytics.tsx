@@ -19,11 +19,11 @@ interface ResearchAnalyticsProps {
 
 export default function ResearchAnalytics({ batchResults = [] }: ResearchAnalyticsProps) {
   const hasBatchData = batchResults.length > 0;
-  
+
   // Calculate distribution
   const bsCount = batchResults.filter(r => r.is_body_shaming).length;
   const nonBsCount = batchResults.length - bsCount;
-  
+
   const distributionData = [
     { name: 'Body Shaming', value: bsCount },
     { name: 'Non-Body Shaming', value: nonBsCount },
@@ -42,7 +42,7 @@ export default function ResearchAnalytics({ batchResults = [] }: ResearchAnalyti
               <CartesianGrid strokeDasharray="3 3" stroke="#000" />
               <XAxis dataKey="name" stroke="#000" tick={{ fontSize: 12 }} />
               <YAxis stroke="#000" tick={{ fontSize: 12 }} domain={[90, 100]} />
-              <Tooltip 
+              <Tooltip
                 contentStyle={{ backgroundColor: '#000', border: '4px solid #FFD700', borderRadius: 0 }}
                 itemStyle={{ color: '#FFD700', fontFamily: 'monospace' }}
               />
